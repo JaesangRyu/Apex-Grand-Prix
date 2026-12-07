@@ -3,6 +3,16 @@
   "clarityProjectId": "zh7z4eiqp0",
   "economy": "live",
   "firebaseDatabaseURL": "https://apex-grand-prix-403dd-default-rtdb.firebaseio.com",
+  "firebaseWeb": {
+    "apiKey": "AIzaSyCCxVqiPtXNLXJy_iEizDMktAieB9nkeX8",
+    "authDomain": "apex-grand-prix-403dd.firebaseapp.com",
+    "databaseURL": "https://apex-grand-prix-403dd-default-rtdb.firebaseio.com",
+    "projectId": "apex-grand-prix-403dd",
+    "storageBucket": "apex-grand-prix-403dd.firebasestorage.app",
+    "messagingSenderId": "406271174827",
+    "appId": "1:406271174827:web:b2671d4b0a70bab5a52fee",
+    "measurementId": "G-9KSH0R7DCK"
+  },
   "iceServers": [
     {
       "urls": "turn:global.relay.metered.ca:80",
@@ -26,7 +36,7 @@
     }
   ],
   "payments": {
-    "enabled": false
+    "enabled": true
   },
   "legal": {
     "privacyUrl": "privacy.html",
