@@ -1,0 +1,39 @@
+{
+ "asphalt": {
+  "world": 120,
+  "n": true,
+  "orm": true,
+  "ao": false,
+  "src": "asphalt_floor_diff_2k.jpg, asphalt_floor_nor_gl_2k.jpg, asphalt_floor_rough_2k.j"
+ },
+ "grass": {
+  "world": 240,
+  "n": true,
+  "orm": true,
+  "ao": false,
+  "src": "leafy_grass_diff_2k.jpg, leafy_grass_nor_gl_2k.jpg, leafy_grass_rough_2k.jpg"
+ },
+ "gravel": {
+  "world": 70,
+  "n": true,
+  "orm": true,
+  "ao": false,
+  "src": "bicolour_gravel_diff_1k.jpg, bicolour_gravel_nor_gl_1k.jpg, bicolour_gravel_roug"
+ },
+ "sand": {
+  "world": 240,
+  "n": true,
+  "orm": true,
+  "ao": false,
+  "src": "sand_03_diff_1k.jpg, sand_03_nor_gl_1k.jpg, sand_03_rough_1k.jpg"
+ },
+ "snow": {
+  "world": 260,
+  "n": true,
+  "orm": true,
+  "ao": true,
+  "src": "c173c832-Snow015_1K-JPG.zip"
+ },
+ "_v": 1,
+ "_mb": 6
+}
