@@ -13,30 +13,10 @@
     "appId": "1:406271174827:web:b2671d4b0a70bab5a52fee",
     "measurementId": "G-9KSH0R7DCK"
   },
-  "iceServers": [
-    {
-      "urls": "turn:global.relay.metered.ca:80",
-      "username": "107d0afe9a137659db7713a0",
-      "credential": "+o/V8tgtQxNg4qYi"
-    },
-    {
-      "urls": "turn:global.relay.metered.ca:80?transport=tcp",
-      "username": "107d0afe9a137659db7713a0",
-      "credential": "+o/V8tgtQxNg4qYi"
-    },
-    {
-      "urls": "turn:global.relay.metered.ca:443",
-      "username": "107d0afe9a137659db7713a0",
-      "credential": "+o/V8tgtQxNg4qYi"
-    },
-    {
-      "urls": "turns:global.relay.metered.ca:443?transport=tcp",
-      "username": "107d0afe9a137659db7713a0",
-      "credential": "+o/V8tgtQxNg4qYi"
-    }
-  ],
   "payments": {
-    "enabled": true
+    "enabled": true,
+    "stripePk": "pk_test_51Uf97X8Y3XHYlUzgmRvioro3OqwtlgrPSY316wA16gfR2ijf10xJc1M35l9eDski4tXxecB81KSczaFk7A0QQmiY00m1buh4wF",
+    "taxIncluded": false
   },
   "legal": {
     "privacyUrl": "privacy.html",
@@ -47,5 +27,6 @@
     "ranked": true,
     "gpRewards": true,
     "reports": true
-  }
+  },
+  "appCheckSiteKey": ""
 }
