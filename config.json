@@ -15,7 +15,7 @@
   },
   "payments": {
     "enabled": true,
-    "stripePk": "pk_test_51Uf97X8Y3XHYlUzgmRvioro3OqwtlgrPSY316wA16gfR2ijf10xJc1M35l9eDski4tXxecB81KSczaFk7A0QQmiY00m1buh4wF",
+    "stripePk": "",
     "taxIncluded": false
   },
   "legal": {
