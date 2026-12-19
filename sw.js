@@ -6,8 +6,8 @@
      build.py 가 파일마다 내용 해시를 __ASSETS__ 에 넣어요 → 새 서비스 워커가 켜질 때(activate) 지난번 목록과 비교해서
      해시가 바뀐 파일 · 목록에서 빠진 파일만 지워요. 바뀐 파일은 처음 쓸 때 한 번 다시 받아요.
    - 부분 요청(range · 음악 스트리밍) · 다른 출처(PeerJS · Firebase · Stripe …)는 건드리지 않아요.
-   20.48.1-20261217152452 · __ASSETS__ 는 build.py 가 빌드할 때마다 바꿔 넣어요 */
-const BUILD = '20.48.1-20261217152452';
+   21.2.0-20261218164957 · __ASSETS__ 는 build.py 가 빌드할 때마다 바꿔 넣어요 */
+const BUILD = '21.2.0-20261218164957';
 const APP_CACHE = 'apexgp-app-' + BUILD;
 const ASSET_CACHE = 'apexgp-assets';
 const META_CACHE = 'apexgp-meta';
