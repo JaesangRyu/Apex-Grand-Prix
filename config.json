@@ -26,7 +26,8 @@
   "switches": {
     "ranked": true,
     "gpRewards": true,
-    "reports": true
+    "reports": true,
+    "errors": true
   },
   "appCheckSiteKey": ""
 }

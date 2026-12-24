@@ -21,9 +21,11 @@ nav{display:flex;gap:12px;margin:8px 0 20px;font-size:14px}hr{border:0;border-to
 <tr><td>Reports you send about a leaderboard name (random player ID, time)</td><td>Our game server</td><td>Moderation</td></tr>
 <tr><td>If you sign in (optional): account ID, email, display name and profile photo from Google or Apple</td><td>Google Firebase Authentication</td><td>To keep your progress and purchases across devices</td></tr>
 <tr><td>If you buy (optional): items bought, amount, date, paid gem balance and spending</td><td>Our game server</td><td>To deliver what you bought and handle support</td></tr>
+<tr><td>Error reports: game version, error message, the screen that was open, device and browser type, language and the random account ID (up to 10 a day)</td><td>Our game server</td><td>To find and fix bugs. Not sent if you turn off Usage analytics in Settings</td></tr>
 </table>
 <p><b>Payments.</b> Card details are entered on Stripe's secure page and never reach the game. Stripe's privacy policy applies to payment data.</p>
 <p><b>Multiplayer.</b> Online races connect players directly (WebRTC). Like any direct connection, your IP address is visible to the other players in your room and to the connection services we use (PeerJS signaling and a TURN relay). We do not store IP addresses.</p>
+<p><b>Challenge links.</b> When you send a challenge, your racer name, car, race time and driving line are written into the link (or QR code) itself. We do not upload or store it. Anyone who has the link can see what it contains.</p>
 <p><b>Usage analytics (Microsoft Clarity).</b> To find confusing screens and fix them, we work with Microsoft Clarity to see how players use the game's menus and screens: taps, clicks, scrolling, which screen is open, whether a race was started or finished, device type, browser, language and approximate country. This is collected through first-party and third-party cookies and similar technologies and is used for site optimization and product improvement. Text you type (such as your nickname) is masked and not recorded. For more about what Microsoft collects and how it uses data, see the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. You can turn this off at any time in Settings → ℹ Info → Usage analytics, and it is not loaded when your browser sends a Global Privacy Control or Do Not Track signal.</p>
 <p><b>Other services.</b> The game may load fonts from Google Fonts. We do not show ads and do not use advertising trackers.</p>
 <h2>2. What we do not do</h2><p>We do not sell or share your personal information for advertising. Please do not use your real name or contact details as a nickname; nicknames are public.</p>
@@ -44,8 +46,10 @@ nav{display:flex;gap:12px;margin:8px 0 20px;font-size:14px}hr{border:0;border-to
 <li><b>클라우드 저장 — 게임 서버(Google Firebase, 미국)</b>: 진행 · 설정(레벨 · 크레딧 · 차 · 꾸미기 · 실전 연습 여부)의 사본. 자동으로 만든 게스트 계정 ID, 또는 연결한 Google · Apple 계정에 묶여요. 브라우저 저장이 지워져도 진행을 잃지 않고, 계정을 연결하면 다른 기기에서도 이어가려고 저장해요.</li>
 <li><b>게임 서버(Google Firebase, 미국)</b>: 명예의 전당 · 시즌 그랑프리에 등록할 때 입력한 닉네임, 기록, 차, 조건, 기기 종류, 날짜, 버전, 리플레이, 차 모습 / 매칭용 무작위 플레이어 ID · 닉네임 · 랭크 점수 / 방 목록(방 이름 · 방장 닉네임 · 인원, 방이 닫히면 곧 지워짐) / 이름 신고(무작위 플레이어 ID · 시각)</li>
 <li><b>계정을 연결한 경우(선택)</b>: Google · Apple 계정 ID, 이메일, 이름, 프로필 사진 — 진행 · 구매를 다른 기기에서도 이어가려고</li>
-<li><b>구매한 경우(선택)</b>: 산 상품, 금액, 날짜, 유료 젬 잔액 · 사용 내역. 카드 정보는 Stripe 결제 페이지에서만 입력되고 게임에는 오지 않아요.</li></ul>
+<li><b>구매한 경우(선택)</b>: 산 상품, 금액, 날짜, 유료 젬 잔액 · 사용 내역. 카드 정보는 Stripe 결제 페이지에서만 입력되고 게임에는 오지 않아요.</li>
+<li><b>오류 보고 — 게임 서버(Google Firebase, 미국)</b>: 게임 버전 · 오류 내용 · 그때 열린 화면 · 기기와 브라우저 종류 · 언어 · 무작위 계정 ID (하루 10개까지). 버그를 찾아 고치려고 모아요. 설정에서 '사용 분석'을 끄면 보내지 않아요.</li></ul>
 <p><b>멀티플레이</b>: 온라인 레이스는 플레이어끼리 직접 연결(WebRTC)해요. 그래서 같은 방 사람과 연결 서비스(PeerJS · TURN 중계)에 IP 주소가 보일 수 있어요. 게임은 IP 주소를 저장하지 않아요.</p>
+<p><b>도전장 링크</b>: 도전장을 보내면 레이서 이름 · 차 · 기록 · 달린 길이 링크(또는 QR) 글자 안에 들어가요. 게임 서버에 올리거나 보관하지 않아요. 링크를 가진 사람은 그 내용을 볼 수 있어요.</p>
 <p><b>사용 분석(Microsoft Clarity)</b>: 헷갈리는 화면을 찾아 고치려고 Microsoft Clarity 로 메뉴 · 화면을 어떻게 쓰는지 봐요. 누른 곳 · 스크롤 · 열린 화면 · 레이스 시작/완주 여부 · 기기 종류 · 브라우저 · 언어 · 대략적인 나라를 쿠키 등으로 모아요. 입력한 글자(닉네임 등)는 가려져서 기록되지 않아요. 자세한 내용은 <a href="https://privacy.microsoft.com/privacystatement">Microsoft 개인정보처리방침</a>을 봐 주세요. 설정 → ℹ 정보 → 사용 분석 에서 언제든 끌 수 있고, 브라우저가 '추적 안 함(GPC · DNT)' 신호를 보내면 아예 불러오지 않아요.</p>
 <p>광고와 광고 추적은 쓰지 않아요. 개인정보를 팔지 않아요. 닉네임은 공개되니 실명 · 연락처를 쓰지 마세요.</p>
 <h2>2. 여러분의 선택</h2><ul>
